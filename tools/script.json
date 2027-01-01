@@ -1,0 +1,17 @@
+{"people":{"leo":{"name":"Leo","voice":"am_michael","speed":1.08},"mia":{"name":"Mia","voice":"af_bella","speed":1.1},"sam":{"name":"Sam","voice":"am_puck","speed":1.05}},
+"lines":[
+{"id":"l1","who":"leo","text":"Okay, pizza. Pineapple. Final answer."},
+{"id":"m1","who":"mia","text":"Absolutely not. Pineapple on pizza is a crime."},
+{"id":"s1","who":"sam","text":"Can we just get two pizzas?"},
+{"id":"l2","who":"leo","text":"Two pizzas? Who is paying for two pizzas?"},
+{"id":"m2","who":"mia","text":"You are! You still owe me for the last one!"},
+{"id":"s2","who":"sam","text":"Guys. Guys! The place closes at ten."},
+{"id":"l3","who":"leo","text":"Then stop arguing and say pineapple."},
+{"id":"m3","who":"mia","text":"I will never say pineapple."},
+{"id":"s3","who":"sam","text":"You just said it. Twice."},
+{"id":"s4","who":"sam","text":"Wait, wait. Ana's talking."},
+{"id":"m4","who":"mia","text":"You what?"},
+{"id":"l4","who":"leo","text":"Hold on. Did you get pineapple?"},
+{"id":"m5","who":"mia","text":"Ana wins. Ana always wins."},
+{"id":"t0","who":"turn","text":"Ana is signing."}
+]}

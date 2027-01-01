@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Word In",
+  "version": "1.0.0",
+  "description": "You sign, and the whole call hears you. They talk, and you read who said what. Works in any call that opens in a tab.",
+  "icons": { "16": "icons/icon-16.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": { "default_title": "Show Word In" },
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.sign-speak.com/*", "https://word-in.pages.dev/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"], "js": ["gate.js"], "run_at": "document_start", "world": "MAIN", "all_frames": true },
+    { "matches": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"], "js": ["bridge.js"], "run_at": "document_start", "all_frames": true }
+  ]
+}

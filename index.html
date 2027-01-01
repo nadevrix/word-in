@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word In: a voice for Deaf people in group calls</title>
+<meta name="description" content="You sign, and the whole call hears you. They talk, and you read who said what. Free, on top of the call app you already use.">
+<meta property="og:title" content="Word In"><meta property="og:description" content="You sign, and the whole call hears you."><meta property="og:image" content="/art/storm.webp">
+<meta name="theme-color" content="#04151b"><link rel="icon" href="/favicon.png"><link rel="preload" as="image" href="/art/storm.webp">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#call">Skip to the call</a>
+<header class="top"><a class="brand" href="/"><img src="/logo.png" alt="" width="58" height="58"><span>Word <b>In</b></span></a>
+  <nav><a href="#call">See it</a><a href="#how">What it does</a><a href="#get">Get it</a></nav></header>
+
+<section class="hero"><div class="sky"></div><div>
+  <h1>Get a<br>word in.</h1>
+  <p>Everyone is talking at once. You sign, and the whole call hears you. They talk, and you read who said what.</p>
+  <p class="do"><a class="btn gold" href="#call" id="see">Watch a call</a><a class="btn wood" href="#get">Add it to my calls, free</a></p>
+</div><div class="foam"></div></section>
+
+<main>
+<section id="call" aria-label="A group call">
+  <div class="stage" id="stage" data-on="false">
+    <div class="seats">
+      <figure class="tile" data-who="leo"><canvas></canvas><figcaption>Leo</figcaption></figure>
+      <figure class="tile" data-who="mia"><canvas></canvas><figcaption>Mia</figcaption></figure>
+      <figure class="tile" data-who="sam"><canvas></canvas><figcaption>Sam</figcaption></figure>
+      <figure class="tile" data-who="ana"><video muted playsinline preload="auto" id="ana"></video><figcaption>Ana <small>signs ASL</small></figcaption><span class="tag" id="anatag" hidden></span></figure>
+      <canvas class="beam" id="beam" aria-hidden="true"></canvas><div class="lamp" aria-hidden="true"></div>
+      <div class="cover" id="cover"><p>Four friends. One pizza. Ana is Deaf, and she has something to say.</p><button class="btn gold" id="start">Join the call</button><small>With sound. Every word is also written.</small></div>
+    </div>
+    <div class="says"><div class="keeper" aria-hidden="true"><img src="/art/keeper.webp" alt=""></div><div id="says" aria-live="polite"><b></b><p class="soft">What is being said shows up here.</p></div></div>
+    <div class="bar">
+      <button class="switch" id="switch" role="switch" aria-checked="false"><i></i><span>Word In is off</span></button>
+      <label class="check"><input type="checkbox" id="check"> Let me check my words before they are spoken</label>
+      <button class="btn small wood" id="again" hidden>Play it again</button>
+    </div>
+  </div>
+  <aside class="log"><h2>Who said what</h2><ol id="log"></ol><p class="quiet" id="logempty">The conversation will be written here, so you can sign first and read after.</p></aside>
+  <div class="seat" id="seat"><div><h2>Now take Ana's seat.</h2><p>Turn on your camera and sign in ASL. IRIS 5 reads you live and the call hears you. No ASL? Let Ana sign it, and watch IRIS 5 read her live.</p></div>
+    <form id="enter"><label>Access code<input id="code" autocomplete="off" spellcheck="false" placeholder="From the hackathon entry"></label>
+      <label class="agree"><input type="checkbox" id="agree"> <span>I agree that my camera picture is sent to Sign-Speak to be read, under its <a href="https://www.sign-speak.com/legal/customer" target="_blank" rel="noopener">terms</a> and <a href="https://www.sign-speak.com/legal/privacy" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+      <div class="two"><button class="btn gold" id="mycam">Use my camera</button><button class="btn wood" type="button" id="analive">Ana signs, read live</button></div><p class="err" id="err" role="alert"></p></form></div>
+</section>
+
+<section id="how"><div class="in"><h2>Everything you need to be in the call</h2>
+  <p class="lead">Not one trick. The whole conversation, both ways, in the call app you already use.</p>
+  <div class="things">
+    <article><img src="/art/bell.webp" alt=""><h3>Your turn is saved first</h3><p>Reading a sentence takes a few seconds, and that is enough to lose your turn. So the moment your hands go up, the call hears “Ana is signing”.</p></article>
+    <article><img src="/art/horn.webp" alt=""><h3>Your voice follows your hands</h3><p>Your words are spoken phrase by phrase, as soon as they are sure. Small signing speaks softly. Big, fast signing speaks up.</p></article>
+    <article><img src="/art/log.webp" alt=""><h3>You miss nothing while you sign</h3><p>Nobody can sign and read at the same time. What was said during your turn waits for you, marked as new, with who said it.</p></article>
+    <article><img src="/art/figure.webp" alt=""><h3>Your face, or an avatar</h3><p>Some days you would rather not be on camera. Pick the Word In camera: it shows an avatar, with your words under it.</p></article>
+  </div></div>
+</section>
+
+<section id="get"><div class="in"><h2>One Word In, in every call</h2>
+  <div class="ways">
+    <article><h3>In your browser</h3><p>For calls that open in a tab. Each tab gets its own voice, its own text and its own history, so two calls never mix.</p>
+      <ol><li>Download it and unzip it.</li><li>Open <code>chrome://extensions</code> and turn on Developer mode.</li><li>Press Load unpacked and choose the folder.</li><li>In your call, pick <b>Word In</b> as the microphone.</li></ol><a class="btn gold" href="/word-in-chrome.zip" download>Download for Chrome</a></article>
+    <article><h3>On your computer</h3><p>For call apps that you install. A small window stays on top of any call and speaks for you through a virtual microphone.</p>
+      <ol><li>Get the code, and run <code>npm install</code> and <code>npm start</code> inside the <code>desktop</code> folder.</li><li>Linux makes the microphone by itself. Windows and Mac need a free virtual cable, and we have not tried them yet.</li><li>In your call app, pick <b>Word-In</b> as the microphone.</li></ol><a class="btn wood" href="https://github.com/nadevrix/word-in#on-your-computer">Get it for desktop</a></article>
+  </div>
+  <p class="free">Free for everyone. Your friends install nothing: they just hear you.</p></div>
+</section>
+<section class="end"><div><h2>For the calls where there is no interpreter.</h2><p>Word In reads American Sign Language and speaks English. It can misread, so it is not for medical, legal or emergency calls. Ana is a signing avatar made by Sign-Speak. Her friends are 3D characters with computer voices.</p></div><img src="/art/keeper-ear.webp" alt=""></section>
+</main>
+<footer><span>Word In, made for the IRIS 5 Hackathon with the Sign-Speak API.</span><a href="https://github.com/nadevrix/word-in">Code and credits</a></footer>
+<script type="module" src="/src/main.js"></script>
+</body></html>

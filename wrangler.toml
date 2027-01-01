@@ -1,0 +1,7 @@
+name = "word-in"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "USES"
+id = "4d67d4e9cf86444cab2211fa603f4f52"

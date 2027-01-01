@@ -1,0 +1,9 @@
+{
+  "name": "word-in-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Word In for call apps that you install: a small window that speaks for you through a virtual microphone.",
+  "main": "main.cjs",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^45.8.2" }
+}
