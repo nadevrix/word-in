@@ -89,6 +89,7 @@ We did not have a Deaf signer with us during the hackathon. The signer in our te
 - It misreads sometimes. Short, clear sentences work best. It is not for medical, legal or emergency calls.
 - It is for the calls where there is no interpreter. It does not replace one.
 - In calls where the service mixes every voice into one, everybody shows up as the same voice.
+- Readings vary, and some are wrong. In our tests, "I ordered two pizzas" has also come out as "I went to VRS". If a mistake would matter, turn on the option to check your words before they are spoken.
 - We have only tried it on Jitsi Meet. Google Meet, Zoom, Teams and Discord are still to be tried.
 
 ## Run it
