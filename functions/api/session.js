@@ -2,7 +2,7 @@
 import { SIGN_SPEAK, allowed, answer } from './_shared.js'
 
 export async function onRequestPost(context) {
-  const no = await allowed(context, 'session', 40); if (no) return no
+  const no = await allowed(context, 'session', 40, 250); if (no) return no
   const { hear } = await context.request.json().catch(() => ({})) // hear: also turn the other people's speech into text
   const r = await fetch(`${SIGN_SPEAK}/realtime/client_secrets`, {
     method: 'POST',

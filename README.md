@@ -76,7 +76,8 @@ flowchart LR
 
 ## What we checked
 
-- **A call page that is not ours**, with strict security rules, fed with a signer as the camera: the call heard "Ana is signing" and then her sentence, and the panel told two voices apart.
+- **A real call on [Jitsi Meet](https://jitsi.org)**, on a public server, between two browsers. Ana's had the extension, and Leo's had nothing installed. Jitsi listed the Word In microphone by itself. We recorded what reached Leo's browser: "Ana is signing", and then her sentence. Her panel wrote down what Leo said.
+- **A bare call page with strict security rules**, where the panel told two voices apart.
 - **The desktop app on Linux**, recording what came out of its microphone.
 - `npm test` for the rules of the turn.
 
@@ -88,7 +89,7 @@ We did not have a Deaf signer with us during the hackathon. The signer in our te
 - It misreads sometimes. Short, clear sentences work best. It is not for medical, legal or emergency calls.
 - It is for the calls where there is no interpreter. It does not replace one.
 - In calls where the service mixes every voice into one, everybody shows up as the same voice.
-- We have not tried it yet on Meet, Zoom, Teams or Discord.
+- We have only tried it on Jitsi Meet. Google Meet, Zoom, Teams and Discord are still to be tried.
 
 ## Run it
 
