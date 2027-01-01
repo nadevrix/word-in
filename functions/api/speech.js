@@ -1,7 +1,7 @@
 import { SIGN_SPEAK, allowed, answer } from './_shared.js'
 
 export async function onRequestPost(context) {
-  const no = await allowed(context, 'speech', 400); if (no) return no
+  const no = await allowed(context, 'speech', 400, 2500); if (no) return no
   const { text, voice } = await context.request.json().catch(() => ({}))
   if (typeof text !== 'string' || !text.trim() || text.length > 600) return answer({ error: 'Nothing to say, or too long.' }, 400)
   const r = await fetch(`${SIGN_SPEAK}/audio/speech`, {

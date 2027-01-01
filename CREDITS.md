@@ -7,6 +7,8 @@
 | Their rooms: lythwood_room, hotel_room, anniversary_lounge | [Poly Haven](https://polyhaven.com) | CC0 |
 | Their voices | [Kokoro](https://github.com/hexgrad/kokoro) | Apache 2.0 |
 | Lighthouse, materials, objects, captain and logo | Generated with OpenAI image tools for this project | |
+| Music in the video: "Skye Cuillin" | Kevin MacLeod, [incompetech.com](https://incompetech.com) | CC BY 4.0 |
+| Narrator in the video | Microsoft Edge voices | |
 | Atkinson Hyperlegible Next | Braille Institute | OFL 1.1 |
 | Bowlby One | Vernon Adams | OFL 1.1 |
 | three.js | [threejs.org](https://threejs.org) | MIT |

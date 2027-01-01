@@ -4,7 +4,7 @@
 
 **A voice for Deaf people in group calls.** You sign, and the whole call hears you. They talk, and you read who said what. It works on top of the call app you already use, and your friends install nothing.
 
-[Try it](https://word-in.pages.dev) · Made for the IRIS 5 Hackathon with the [Sign-Speak API](https://docs.sign-speak.com)
+[Try it](https://word-in.pages.dev) · [Watch the video](https://www.youtube.com/watch?v=iZkKu6HmdTg) · Made for the IRIS 5 Hackathon with the [Sign-Speak API](https://docs.sign-speak.com)
 
 ![The call hears Ana](docs/call.jpg)
 

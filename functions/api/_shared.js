@@ -3,7 +3,7 @@ export const answer = (body, status = 200) => Response.json(body, { status, head
 
 const today = () => new Date().toISOString().slice(0, 10)
 /** Who is asking. An IPv6 home gets a whole block of addresses, so only its first half counts. */
-const visitor = (r) => { const ip = r.headers.get('CF-Connecting-IP') || 'local'; return ip.includes(':') ? ip.split(':').slice(0, 4).join(':') : ip }
+const visitor = (r) => { const ip = r.headers.get('CF-Connecting-IP') || 'local'; if (!ip.includes(':')) return ip; const [a, b] = ip.split('::').map((x) => x.split(':').filter(Boolean)); return [...a, ...Array(b ? 8 - a.length - b.length : 0).fill('0'), ...(b || [])].slice(0, 4).join(':') }
 
 /** Judges and testers come in with a code. Each visitor, and everybody together, has a daily allowance, so nobody can use up the credit. */
 export async function allowed(context, kind, most, all) {
