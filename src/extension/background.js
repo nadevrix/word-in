@@ -8,5 +8,5 @@ const ERRANDS = {
   async signal({ url, method, headers, body }) { if (!SIGNAL.test(url) || !/^(POST|PATCH|DELETE)$/.test(method)) throw new Error('Not allowed'); const r = await fetch(url, { method, headers, body }); return { status: r.status, location: r.headers.get('Location'), body: await r.text() } },
   async face({ n }) { return base64(await (await fetch(chrome.runtime.getURL(`face/${n | 0}.webp`))).arrayBuffer()) },
 }
-chrome.runtime.onMessage.addListener((m, from, reply) => { if (!ERRANDS[m.errand]) return; ERRANDS[m.errand](m.data || {}).then((ok) => reply({ ok }), (e) => reply({ bad: e.message })); return true })
+chrome.runtime.onMessage.addListener((m, from, reply) => { if (typeof m.errand !== 'string' || !Object.hasOwn(ERRANDS, m.errand)) return; ERRANDS[m.errand](m.data || {}).then((ok) => reply({ ok }), (e) => reply({ bad: e.message })); return true })
 chrome.action.onClicked.addListener((tab) => chrome.tabs.sendMessage(tab.id, { show: true }, { frameId: 0 }).catch(() => {}))

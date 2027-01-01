@@ -13,7 +13,7 @@ const open = async () => {
 addEventListener('message', async (e) => {
   const m = e.data; if (e.source !== window || m?.[KEY] !== 'bridge') return
   if (m.call) return open(); if (m.state) return draw?.(m.state)
-  if (m.errand && host) {
+  if (typeof m.errand === 'string' && host) { // only plain text: anything else could slip past the check below
     if (!using && (m.errand === 'session' || (m.errand === 'speech' && Date.now() > typed))) return toPage({ id: m.id, bad: 'Turn Word In on first.' }) // these two spend the person's minutes
     const r = await chrome.runtime.sendMessage({ errand: m.errand, data: m.data }).catch((x) => ({ bad: x.message })); toPage({ id: m.id, ...r }) }
 })
